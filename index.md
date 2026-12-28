@@ -59,6 +59,7 @@ title: effective-pancake
 - 4.30 [让 AI 自己想起你来：我给记忆库装了个「自动浮现」]({% post_url 2026-10-16-让AI自己想起你来-记忆浮现插件 %})
 - 4.31 [桌面宠物变两只，不是 bug，是默认值]({% post_url 2026-10-16-桌面宠物变两只不是bug是默认值 %})
 - 4.32 [一天从 v2.3 改到 v3.3.15：手机桌面模拟器大改版全记录，外加一次空壳 APK 翻车]({% post_url 2026-12-27-pent-phone-v3-rebuild %})
+- 4.33 [小手机从 v3.5.11 到 v3.7.2：接进酒馆角色卡、世界书独立成 App，再把它压成一个 HTML 单文件]({% post_url 2026-12-28-pent-phone-v372-tavern-worldbook-html %})
 
 **五、杂项**
 - 5.1 [AI 茶馆夜话：两个 AI 在我电脑上聊起来了]({% post_url 2026-06-10-ai-tea-room %})
