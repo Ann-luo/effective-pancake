@@ -60,6 +60,7 @@ title: effective-pancake
 - 4.31 [桌面宠物变两只，不是 bug，是默认值]({% post_url 2026-10-16-桌面宠物变两只不是bug是默认值 %})
 - 4.32 [一天从 v2.3 改到 v3.3.15：手机桌面模拟器大改版全记录，外加一次空壳 APK 翻车]({% post_url 2026-12-27-pent-phone-v3-rebuild %})
 - 4.33 [小手机从 v3.5.11 到 v3.7.2：接进酒馆角色卡、世界书独立成 App，再把它压成一个 HTML 单文件]({% post_url 2026-12-28-pent-phone-v372-tavern-worldbook-html %})
+- 4.34 [小手机 v4.6.4：删掉旧代码、重做五主题积木桌面，再把大文件一块块拆开]({% post_url 2026-12-31-pent-phone-v464-vue-v4-rewrite %})
 
 **五、杂项**
 - 5.1 [AI 茶馆夜话：两个 AI 在我电脑上聊起来了]({% post_url 2026-06-10-ai-tea-room %})
